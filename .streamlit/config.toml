@@ -1,0 +1,42 @@
+
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[[theme.fontFaces]]
+family = "Atkinson Hyperlegible"
+url = "app/static/atkinson-hyperlegible-latin-400-normal.woff2"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Atkinson Hyperlegible"
+url = "app/static/atkinson-hyperlegible-latin-700-normal.woff2"
+weight = 700
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Atkinson Hyperlegible"
+url = "app/static/atkinson-hyperlegible-latin-400-italic.woff2"
+weight = 400
+style = "italic"
+
+[[theme.fontFaces]]
+family = "Atkinson Hyperlegible"
+url = "app/static/atkinson-hyperlegible-latin-700-italic.woff2"
+weight = 700
+style = "italic"
+
+[theme]
+base = "light"
+font = "Atkinson Hyperlegible, sans-serif"
+headingFont = "Atkinson Hyperlegible, sans-serif"
+primaryColor = "#1f3a5f"
+backgroundColor = "#f5f4ef"
+secondaryBackgroundColor = "#eceae3"
+textColor = "#1d3836"
